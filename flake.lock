@@ -127,11 +127,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1780347968,
-        "narHash": "sha256-I8ibSDQx+E8cgw6k3UxX6Bm7awmGoKSTXc8Gt1Zbpp4=",
+        "lastModified": 1780408569,
+        "narHash": "sha256-s7Tv6FUQThRAvW8En8XVC6HMb0uiikzVccCcCo9u/Bg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "d0af9b8bf3b4a1d449be7034bebc9f8f9fd6ee99",
+        "rev": "f384af1bec6423a0d4ba1855917ab948f64e5808",
         "type": "github"
       },
       "original": {
@@ -159,11 +159,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1780348417,
-        "narHash": "sha256-wo6yw3xwb9NF6r5WfWNUWNLGTqXVfTzqrpeflbK/dr0=",
+        "lastModified": 1780413390,
+        "narHash": "sha256-pJ9/gPYifU3xr/aIAOJ4AQ944EMLNgUS5yBtbqnbX4E=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "7c261352157c78a8f954e0210b726fb6dc997d1b",
+        "rev": "5515c89b3efa4c96874c188d2ac44d689eb803e5",
         "type": "github"
       },
       "original": {
@@ -175,11 +175,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1780346996,
-        "narHash": "sha256-jlFFFHp3GVKMx7U8Ujk16L8USKtkQNXJvKeMrdyJc1Q=",
+        "lastModified": 1780409074,
+        "narHash": "sha256-CMWjSPYBXzAkEhF7qYlv04QoS9dyrvMm2ArIEWh5jB0=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "0305ba8ab1b060b27e56c60c7ee64464e2744dd6",
+        "rev": "fe21d2431113c89f8b69c93674d6f2ce875d71aa",
         "type": "github"
       },
       "original": {
@@ -271,11 +271,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1780327445,
-        "narHash": "sha256-XhfcwKO12H6OJ+veIy9HCeyt/ifWhFaeD79HXi+1nps=",
+        "lastModified": 1780414598,
+        "narHash": "sha256-ADAC+dPxjWXhiS2ldX5XjhDtPQwrmJUHWOULlooiRWI=",
         "ref": "refs/heads/main",
-        "rev": "81ebb1cd250d4005f9525ae403e44b1aa1cb6044",
-        "revCount": 1,
+        "rev": "0b2e75810c956f31dd1a7302ed9777ae8a4841a0",
+        "revCount": 3,
         "type": "git",
         "url": "ssh://git@github.com/eg0n/nix-secrets.git"
       },

@@ -71,7 +71,7 @@ let name = "Adam Brown";
       user.email = email;
       init.defaultBranch = "main";
       core = {
-	    editor = "vim";
+        editor = "vim";
         autocrlf = "input";
       };
       pull.rebase = true;
@@ -267,19 +267,19 @@ let name = "Adam Brown";
       )
     ];
     settings = {
-      "github.com" = lib.mkMerge [
-        { identitiesOnly = true; }
-        (lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
-          identityFile = "/home/${user}/.ssh/id_ed25519";
-        })
-        (lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
-          identityFile = "/Users/${user}/.ssh/id_ed25519";
-        })
-      ];
       "*" = {
         # Set the default values we want to keep
         hashKnownHosts = true;
       };
+      "github.com" = lib.mkMerge [
+        { identitiesOnly = true; }
+        (lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
+          identityFile = "/home/${user}/.ssh/id_github";
+        })
+        (lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
+          identityFile = "/Users/${user}/.ssh/id_github";
+        })
+      ];
     };
   };
 
